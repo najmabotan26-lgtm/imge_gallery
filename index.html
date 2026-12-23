@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>My Image Gallery</h1>
+    <p>Explore beautiful moments</p>
+</header>
+
+<main>
+    <div class="filters">
+        <button class="active" data-filter="all">All</button>
+        <button data-filter="nature">Nature</button>
+        <button data-filter="travel">Travel</button>
+        <button data-filter="city">City</button>
+    </div>
+
+    <div class="gallery" id="galleryGrid">
+
+        <div class="photo" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700" alt="Nature">
+            <span>Morning Nature</span>
+        </div>
+
+        <div class="photo" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700" alt="Travel">
+            <span>Adventure</span>
+        </div>
+
+        <div class="photo" data-category="city">
+            <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700" alt="City">
+            <span>City Lights</span>
+        </div>
+
+        <div class="photo" data-category="nature">
+            <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Forest">
+            <span>Green Forest</span>
+        </div>
+
+        <div class="photo" data-category="travel">
+            <img src="https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=700" alt="Mountain">
+            <span>Mountain View</span>
+        </div>
+
+        <div class="photo" data-category="city">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=700" alt="Skyline">
+            <span>Beautiful City</span>
+        </div>
+
+    </div>
+</main>
+
+<div class="lightbox" id="lightbox">
+    <button class="close" id="closeLightbox">✕</button>
+    <button class="prev" id="prevImage">❮</button>
+    <img id="lightboxImage" src="" alt="Expanded image">
+    <button class="next" id="nextImage">❯</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
